@@ -137,7 +137,7 @@
             "grid-columns": 3
         },
         "canonical-link": {
-            "baseURL": "https://kehssy.site.chatai101.com"
+            "baseURL": "https://test-1202-1.lanyingim.cn"
         },
         "image-captions": {
             "caption": "_CAPTION_"
@@ -159,7 +159,7 @@
         "seenical": {
             "footer_note": "",
             "lanying_link": "",
-            "sitemap_hostname": "https://kehssy.site.chatai101.com/",
+            "sitemap_hostname": "https://test-1202-1.lanyingim.cn/",
             "sitemap_default_language": ""
         }
     }
