@@ -11,6 +11,10 @@
         "en": {
             "source_dir": "en",
             "public_path": "/en/"
+        },
+        "zh-hant": {
+            "source_dir": "zh-hant",
+            "public_path": "/zh-hant/"
         }
     },
     "legacy_root_language": "zh-hans",

@@ -1,0 +1,51 @@
+{
+    "language": "zh-hant",
+    "title": "蓝莺1202-1 文档站",
+    "pluginsConfig": {
+        "versions": {
+            "options": [
+                {
+                    "value": "/",
+                    "text": "简体中文"
+                },
+                {
+                    "value": "/en/",
+                    "text": "English"
+                },
+                {
+                    "value": "/zh-hant/",
+                    "text": "繁體中文"
+                }
+            ]
+        },
+        "edit-link": {
+            "label": "在 GitHub 上編輯",
+            "base": "https://github.com/maxim-top/seenical-gitbook-60-1796112925/blob/master"
+        },
+        "tbfed-pagefooter": {
+            "modify_label": "更新時間：",
+            "copyright": "  | <a href='/' data-seenical-site-path=\"/\" target='_blank' style='text-decoration:none!important;'>首頁</a> | <a href='/sitemap.xml' data-seenical-site-path=\"/sitemap.xml\" style='text-decoration:none!important;' target='_blank'>網站地圖</a>"
+        },
+        "intopic-toc": {
+            "label": "目錄"
+        },
+        "logo": {
+            "url": "/"
+        },
+        "meta": {
+            "data": [
+                {
+                    "name": "keywords",
+                    "content": ""
+                }
+            ]
+        },
+        "seenical": {
+            "footer_note": "",
+            "lanying_link": "",
+            "hook_sentence_slogan": "",
+            "sitemap_hostname": "https://test-1202-1.lanyingim.cn/",
+            "hook_sentence_image": ""
+        }
+    }
+}
